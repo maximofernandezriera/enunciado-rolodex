@@ -2,7 +2,7 @@
 
 ## **🎯 El Proyecto**
 
-Desarrollar una aplicación de línea de comandos (CLI) en **Java** capaz de rescatar los contactos de un viejo Rolodex físico y digitalizarlos en un práctico archivo CSV.
+Desarrollar una aplicación de línea de comandos (CLI) en **Java** capaz de rescatar los contactos de un viejo [Rolodex](https://ca.wikipedia.org/wiki/Rolodex) físico y digitalizarlos en un práctico archivo CSV.
 
 ## **📋 Contexto del Proyecto**
 
