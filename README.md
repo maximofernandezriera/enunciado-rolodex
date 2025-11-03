@@ -1,6 +1,6 @@
 # **Práctica 1: Importador CLI de Rolodex a CSV**
 
-## **🎯 El proyecto**
+## **🎯 El Proyecto**
 
 Desarrollar una aplicación de línea de comandos (CLI) en **Java** capaz de rescatar los contactos de un viejo Rolodex físico y digitalizarlos en un práctico archivo CSV.
 
@@ -160,9 +160,19 @@ rolodex-cli/
 
 ```
 
+## **💡 Métodos del Proyecto**
+
+Los métodos que deben tenerse al final del desarrollo:
+
+- **main(String[] args)** - Método principal que ejecuta la aplicación, maneja el bucle de entrada de contactos y la interacción con el usuario
+- **initializeCsvFile()** - Método que inicializa el archivo CSV con el encabezado si no existe o está vacío
+- **appendToCSV(String name, String phone, String email)** - Método que añade un registro de contacto al archivo CSV
+- **escapeCsvField(String field)** - Método que "escapa" los campos CSV que contienen caracteres especiales (comas, comillas, saltos de línea)
+
+
 ## **🚀 Ejemplo de Ejecución**
 
-![Ejemplo de ejecución]([[https://www.luisllamas.es/foto-de-gatito.jpg](https://gist.github.com/user-attachments/assets/94951bbc-0896-4e12-a43e-8e712d3318fd](https://github-production-user-asset-6210df.s3.amazonaws.com/43608040/508861871-94951bbc-0896-4e12-a43e-8e712d3318fd.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20251103%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20251103T085610Z&X-Amz-Expires=300&X-Amz-Signature=9ed3f32e6124559b97175e214a6054465f8b73b4f1c816dfdf1c28f3d1e8f166&X-Amz-SignedHeaders=host)))
+![Ejemplo de ejecución](rolodex.png)
 
 ## **💡 Consejos y Buenas Prácticas**
 
